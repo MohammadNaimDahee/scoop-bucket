@@ -1,12 +1,12 @@
 {
-    "version": "0.3.0",
+    "version": "0.4.0",
     "description": "FleetPerch: open-source, local-first real-time monitor and dashboard for AI coding agents: Claude Code, Codex, OpenCode, GitHub Copilot.",
     "homepage": "https://fleetperch.com/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/MohammadNaimDahee/realtime-agent-monitor/releases/download/v0.3.0/fleetperch-x86_64-pc-windows-msvc.zip",
-            "hash": "d62236f581d06e1f978d053c00b451b2c7ce11d7d09a75dd054237b21e61af26"
+            "url": "https://github.com/MohammadNaimDahee/realtime-agent-monitor/releases/download/v0.4.0/fleetperch-x86_64-pc-windows-msvc.zip",
+            "hash": "0a7324e86b5a5597ac311ff95368bc5f104fa2466aab9e2ee60c5c7cb36140f4"
         }
     },
     "bin": "fleetperch.exe",
